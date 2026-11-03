@@ -1,0 +1,11 @@
+env=baremetal
+start=2026-11-02T11:45:23+07:00
+iterations=30 cpu_threads=2 cpu_set=0,2
+sysbench_time=10 fio_runtime=10 fio_size=1G iperf_time=10
+iperf_server=127.0.0.1 fio_dir=/home/kelompok-6/benchmark/scripts/fio_test
+governor=powersave
+Linux kelompok-6-IdeaPad-Slim-3-14AMN8 7.0.0-42-generic #42~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct 19 14:43:01 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+sysbench 1.0.20
+fio-3.36
+iperf 3.16 (cJSON 1.7.15)
+end=2026-11-02T12:19:33+07:00
