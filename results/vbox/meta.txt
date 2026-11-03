@@ -1,0 +1,11 @@
+env=vbox
+start=2026-11-02T13:17:48+00:00
+iterations=30 cpu_threads=2 cpu_set=0,2
+sysbench_time=10 fio_runtime=10 fio_size=1G iperf_time=10
+iperf_server=192.168.56.1 fio_dir=/home/bench/bench/fio_test
+governor=
+Linux bench 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+sysbench 1.0.20
+fio-3.36
+iperf 3.16 (cJSON 1.7.15)
+end=2026-11-02T13:58:28+00:00
