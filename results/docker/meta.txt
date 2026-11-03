@@ -1,0 +1,11 @@
+env=docker
+start=2026-11-02T18:26:57+00:00
+iterations=30 cpu_threads=2 cpu_set=0,2
+sysbench_time=10 fio_runtime=10 fio_size=1G iperf_time=10
+iperf_server=172.17.0.1 fio_dir=/fio
+governor=powersave
+Linux 1885b1c15f4f 7.0.0-42-generic #42~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct 19 14:43:01 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+sysbench 1.0.20
+fio-3.36
+iperf 3.16 (cJSON 1.7.15)
+end=2026-11-02T19:06:19+00:00
